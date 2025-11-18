@@ -1,0 +1,80 @@
+/*esercizio 1*/
+
+.jumbotron h1 {
+    color: red;
+
+}
+
+/*esercizio 2*/
+
+.justify-content-between span {
+    background-color: blue;
+}
+
+
+/*esercizio 3*/
+
+.jumbotron .lead a {
+    color: blueviolet;
+}
+
+
+/*esercizio 4*/
+.blog-post:first-of-type {
+    border: 2px solid red;
+}
+
+
+/*esercizio 5*/
+
+.blog-main .blog-post:first-of-type hr {
+    border-top: 2px solid red;
+}
+
+
+/*esercizio 6*/
+
+.nav span:nth-child(2n + 2) {
+    color: white;
+}
+
+
+/*esercizio 7*/
+
+.p-4 .mb-0 li {
+    background-color: aqua;
+}
+
+
+/*esercizio 8*/
+
+.blog-post:nth-of-type(2) .blog-post-meta a {
+    color: red;
+}
+
+
+/*esercizio 9*/
+
+.blog-post:nth-of-type(3) li:nth-of-type(2) {
+    color: gold;
+}
+
+
+/*esercizio 10*/
+
+.float-right.mb-3.mr-3 {
+    background-color: blueviolet;
+}
+
+/*esercizio 11*/
+
+.btn.btn-outline-secondary.disabled {
+    background-color: blueviolet;
+}
+
+
+/*esercizio 12*/
+
+.blog-footer a:nth-of-type(2) {
+    color: green;
+}
